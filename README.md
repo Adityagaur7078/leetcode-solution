@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0018-4sum) |
+| [0027-remove-element](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0027-remove-element) |
 | [0057-insert-interval](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0057-insert-interval) |
 | [0088-merge-sorted-array](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0217-contains-duplicate) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0027-remove-element](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0088-merge-sorted-array) |
 ## Greedy
 |  |

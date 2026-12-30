@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0027-remove-element) |
+| [0055-jump-game](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0057-insert-interval) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0088-merge-sorted-array) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0678-valid-parenthesis-string](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0678-valid-parenthesis-string) |
 ## Math
@@ -95,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0010-regular-expression-matching](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0010-regular-expression-matching) |
 | [0032-longest-valid-parentheses](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0032-longest-valid-parentheses) |
+| [0055-jump-game](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0678-valid-parenthesis-string](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0678-valid-parenthesis-string) |

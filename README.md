@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0217-contains-duplicate) |
+| [0274-h-index](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0274-h-index) |
 | [0704-binary-search](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0704-binary-search) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Adityagaur7078/leetcode-solution/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Adityagaur7078/leetcode-solution/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0242-valid-anagram) |
+| [0274-h-index](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0274-h-index) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -171,4 +173,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0169-majority-element) |
+## Counting Sort
+|  |
+| ------- |
+| [0274-h-index](https://github.com/Adityagaur7078/leetcode-solution/tree/master/0274-h-index) |
 <!---LeetCode Topics End-->
